@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head><title>House Price Predictor</title></head>
+<body>
+<h2>House Price Prediction</h2>
+<form action="/predict" method="post">
+<input name="GrLivArea" placeholder="Living Area"><br>
+<input name="BedroomAbvGr" placeholder="Bedrooms"><br>
+<input name="FullBath" placeholder="Bathrooms"><br>
+<input name="GarageCars" placeholder="Garage"><br>
+<input name="YearBuilt" placeholder="Year Built"><br>
+<input name="LotArea" placeholder="Lot Area"><br>
+<button type="submit">Predict</button>
+</form>
+<br>
+{{ prediction_text }}
+</body>
+</html>
